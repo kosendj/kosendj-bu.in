@@ -7,9 +7,9 @@ TWIPLA_URL = 'https://twipla.jp/events/752251'
 INPUT = <<~TEXT
   名前	ジャンル	所要時間	開始時間	終了時刻
   うなすけ	EDM, Dub Step, Big Room	1:00:00	14:00	15:00
-  furaji		1:00:00	15:00	16:00
+  furaji	ドパ忘年	1:00:00	15:00	16:00
   HolyGrail	忘年会	1:00:00	16:00	17:00
-  DS		1:00:00	17:00	18:00
+  DS	Bonencore	1:00:00	17:00	18:00
   sorah		1:00:00	18:00	19:00
   Takayuki Tominaga	年忘れ	1:00:00	19:00	20:00
 TEXT
