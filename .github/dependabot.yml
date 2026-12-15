@@ -3,17 +3,29 @@ updates:
 - package-ecosystem: bundler
   directory: "/"
   schedule:
-    interval: daily
+    interval: monthly
   open-pull-requests-limit: 10
+  groups:
+    bundler:
+      patterns:
+      - "*"
 
 - package-ecosystem: npm
   directory: "/"
   schedule:
-    interval: daily
+    interval: monthly
   open-pull-requests-limit: 5
+  groups:
+    npm:
+      patterns:
+      - "*"
 
 - package-ecosystem: github-actions
   directory: "/"
   schedule:
-    interval: daily
+    interval: monthly
   open-pull-requests-limit: 5
+  groups:
+    github-actions:
+      patterns:
+      - "*"
